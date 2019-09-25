@@ -27,3 +27,8 @@ For this **39 GPIO pins** are needed:
 
 ## Keyboard connector
 
+Currently a PS/2 connector for keyboards is planned. The exact schematics are currently undecided, as some PS/2-keyboards expect 5 V, while the FPGA is can only safely handle voltages up to 3.3 V.
+
+**Proposal**: Don't put a PS/2-connector directly on the board. Instead, let's have a pin connector with GND, 3.3 V, 5 V, CLK and DATA that can receive a daughter-board. This gives us flexibility to try out different approaches to interfacing with keyboards.
+
+For the keyboard connector, **2 GPIO pins** are needed.
