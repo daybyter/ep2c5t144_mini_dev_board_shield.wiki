@@ -43,3 +43,23 @@ Note that full-sized SD cards and microSD card have slightly different pin layou
 
 **Proposal**: Just utilize a cheap Arduino microSD adapter from eBay to avoid problems with sourcing microSD-sockets that can be soldered by hand?
 
+## UART connector
+
+Having a UART connector is useful for, e.g., console output on another computer or loading arbitrary data into RAM via bootloader. UARTs offer a cheap and easy-to-program-for way to communicate.
+
+This needs **3 GPIO pins** (RX, TX, some reset line to be operated, e.g., by RTS signal to enter bootloader)
+
+## SPI EEPROM and SPI-bus connector
+
+SPI EEPROMs such as [Winbond W25Q32](https://www.winbond.com/resource-files/w25q32jv%20dtr%20revf%2002242017.pdf )offer a cheap way to store very useful amounts of data, for instance, firmware (the W25Q32 stores 4 Megabytes and costs less than a buck).
+
+The SPI-bus can also be shared with other devices by employing a chip-select per device.
+
+
+**Proposal**: Include a SPI-EEPROM to be able to store firmware. Additionally, have a pin connector with SPI-signals and additional chip-selects:
+
+* SPI signals: CLK, MISO, MOSI
+* one chip select for SPI-EEPROM
+* two chip selects for pin connector
+
+The proposal needs **6 GPIO pins**
