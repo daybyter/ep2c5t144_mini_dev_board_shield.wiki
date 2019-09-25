@@ -51,7 +51,7 @@ This needs **3 GPIO pins** (RX, TX, some reset line to be operated, e.g., by RTS
 
 ## SPI EEPROM and SPI-bus connector
 
-SPI EEPROMs such as [Winbond W25Q32](https://www.winbond.com/resource-files/w25q32jv%20dtr%20revf%2002242017.pdf )offer a cheap way to store very useful amounts of data, for instance, firmware (the W25Q32 stores 4 Megabytes and costs less than a buck).
+SPI EEPROMs such as [Winbond W25Q32](https://www.winbond.com/resource-files/w25q32jv%20dtr%20revf%2002242017.pdf ) offer a cheap way to store very useful amounts of data, for instance, firmware (the W25Q32 stores 4 Megabytes and costs less than a buck).
 
 The SPI-bus can also be shared with other devices by employing a chip-select per device.
 
