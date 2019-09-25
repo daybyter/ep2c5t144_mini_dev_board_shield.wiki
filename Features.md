@@ -32,3 +32,14 @@ Currently a PS/2 connector for keyboards is planned. The exact schematics are cu
 **Proposal**: Don't put a PS/2-connector directly on the board. Instead, let's have a pin connector with GND, 3.3 V, 5 V, CLK and DATA that can receive a daughter-board. This gives us flexibility to try out different approaches to interfacing with keyboards.
 
 For the keyboard connector, **2 GPIO pins** are needed.
+
+## SD card socket
+
+SD cards can be interfaced to via SPI interface.
+
+This needs **4 GPIO pins** (CLK, CS, MISO, MOSI).
+
+Note that full-sized SD cards and microSD card have slightly different pin layouts. Weak pullups to data lines are sometimes recommended.
+
+**Proposal**: Just utilize a cheap Arduino microSD adapter from eBay to avoid problems with sourcing microSD-sockets that can be soldered by hand?
+
