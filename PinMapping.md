@@ -10,6 +10,8 @@
 | 76  | ???    | Pin LVDS41p/nCEO is assigned to pin location Pin_76 (IOC_X28_Y2_N0) |
 | 80  | no     | connected to GND |
 | 81  | no     | connected to VCC1.2 |
-| 91  | input  | input only
+| 88  | input  | input only
 | 89  | input  | input only
+| 90  | input  | input only
+| 91  | input  | input only
 | 144 | no     | connected to GND via push-button |
