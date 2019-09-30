@@ -4,6 +4,7 @@
 | 7   | no     | on-board LED, low to light LED |
 | 9   | no     | on-board LED, low to light LED |
 | 17  | no     | 50 MHz clock |
+| 18  | input  | input only |
 | 21  | input  | input only |
 | 22  | input  | input only |
 | 26  | no     | connected to VCC1.2 |
