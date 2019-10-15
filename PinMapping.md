@@ -40,6 +40,7 @@
 | PIN_24 | spi0_clk
 | PIN_28 | spi0_cs1
 | PIN_8 | spi0_cs2
+| PIN_4 | spi0_cs3
 | PIN_21 | spi0_miso
 | PIN_25 | spi0_mosi
 | PIN_142 | sram_a0
